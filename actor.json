@@ -1,0 +1,8 @@
+{
+  "actorSpecification": 1,
+  "name": "bioladen-haendler-extractor",
+  "title": "Weiling/bioladen* Extractor (v3.6.2 fast)",
+  "version": "3.6.2",
+  "description": "Iteriert PLZ via Formular (Single Navigation), erkennt iframes, parst Karten sofort und \u00f6ffnet Details mit kurzem Timeout; ausf\u00fchrliche Fortschrittslogs.",
+  "dockerfile": "./Dockerfile"
+}
